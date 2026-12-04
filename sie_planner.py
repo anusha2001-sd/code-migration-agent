@@ -1,14 +1,8 @@
 import ast
 import os
 import numpy as np
-from sie_sdk import SIEClient
-from dotenv import load_dotenv
+from tools import sie
 
-load_dotenv()
-sie = SIEClient(
-    api_key=os.environ["SIE_API_KEY"],
-    base_url="https://api.superlinked.com",
-)
 REPO_DIR = "./target_repo"
 
 def get_sie_embedding(text: str) -> np.ndarray:
@@ -38,9 +32,10 @@ def extract_functions(filepath: str) -> list[dict]:
     return functions
 
 def sie_find_callers(func_name: str, func_code: str) -> list[str]:
-    """Finds callers in the 65k+ LOC repo and ranks them using SIE bge-m3 embeddings."""
+    """Scans the entire target_repo for callers and ranks them via SIE bge-m3 embeddings."""
     candidates = []
-    for root, _, files in os.walk(os.path.join(REPO_DIR, "rich")):
+    for root, dirs, files in os.walk(REPO_DIR):
+        dirs[:] = [d for d in dirs if d not in (".git", "venv", "__pycache__", "tests", "test")]
         for file in files:
             if file.endswith(".py"):
                 path = os.path.join(root, file)
@@ -53,10 +48,9 @@ def sie_find_callers(func_name: str, func_code: str) -> list[str]:
     if not candidates:
         return []
 
-    # Use SIE semantic similarity to rank top 3 most relevant caller contexts
     query_vec = get_sie_embedding(f"Function {func_name}:\n{func_code}")
     scored = []
-    for c in candidates[:8]:  # Cap at 8 to save SIE credits
+    for c in candidates[:8]:
         c_vec = get_sie_embedding(c)
         score = float(np.dot(query_vec, c_vec))
         scored.append((score, c))
@@ -70,6 +64,5 @@ def sie_rank_and_plan(filepath: str) -> list[dict]:
     for fn in funcs:
         fn["callers"] = sie_find_callers(fn["name"], fn["code"])
 
-    # Sort by caller count first (leaf functions first), then lines of code
     funcs.sort(key=lambda f: (len(f["callers"]), f["loc"]))
     return funcs

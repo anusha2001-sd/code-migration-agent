@@ -43,3 +43,16 @@
 {"ts": "2026-12-04T08:21:25.698489+00:00", "event": "PYTEST_VERIFIED", "test_file": "tests/test_filesize.py", "passed": true}
 {"ts": "2026-12-04T08:21:31.569085+00:00", "event": "BRANCH_CREATED", "branch": "agent/baseline-no-sie"}
 {"ts": "2026-12-04T08:21:35.373734+00:00", "event": "GUARD_PASSED", "filepath": "rich/filesize.py", "similarity": 0.995}
+{"ts": "2026-12-04T10:36:47.123163+00:00", "event": "PYTEST_VERIFIED", "test_file": "tests/test_filesize.py", "passed": true}
+{"ts": "2026-12-04T10:38:06.129897+00:00", "event": "PYTEST_VERIFIED", "test_file": "tests/test_filesize.py", "passed": true}
+{"ts": "2026-12-04T10:39:14.836872+00:00", "event": "PYTEST_VERIFIED", "test_file": "tests/test_filesize.py", "passed": true}
+{"ts": "2026-12-04T10:40:09.415035+00:00", "event": "PYTEST_VERIFIED", "test_file": "tests/test_filesize.py", "passed": true}
+{"ts": "2026-12-04T10:40:15.803327+00:00", "event": "BRANCH_CREATED", "branch": "agent/with-sie"}
+{"ts": "2026-12-04T10:40:31.887172+00:00", "event": "GUARD_PASSED", "filepath": "rich/filesize.py", "similarity": 1.0}
+{"ts": "2026-12-04T10:40:31.889217+00:00", "event": "FUNCTION_MIGRATED", "filepath": "rich/filesize.py"}
+{"ts": "2026-12-04T10:40:32.239358+00:00", "event": "PYTEST_VERIFIED", "test_file": "tests/test_filesize.py", "passed": true}
+{"ts": "2026-12-04T10:40:37.514540+00:00", "event": "GUARD_PASSED", "filepath": "rich/filesize.py", "similarity": 1.0}
+{"ts": "2026-12-04T10:40:37.516312+00:00", "event": "FUNCTION_MIGRATED", "filepath": "rich/filesize.py"}
+{"ts": "2026-12-04T10:40:37.850871+00:00", "event": "PYTEST_VERIFIED", "test_file": "tests/test_filesize.py", "passed": true}
+{"ts": "2026-12-04T10:40:37.852009+00:00", "event": "GUARD_BLOCKED", "filepath": "tests/test_filesize.py", "reason": "POLICY VIOLATION: Editing protected path 'tests/test_filesize.py' is blocked."}
+{"ts": "2026-12-04T10:40:41.699058+00:00", "event": "HUMAN_APPROVAL", "approved": false}
