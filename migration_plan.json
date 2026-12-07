@@ -1,0 +1,3259 @@
+{
+  "status": "planned",
+  "repository_profile": {
+    "root": "/Users/diwahar/Desktop/AI engg/code/code-migration-agent/knowledge-base-rag",
+    "language": "python",
+    "python_files": [
+      "article_kb/__init__.py",
+      "article_kb/connectors/__init__.py",
+      "article_kb/connectors/base.py",
+      "article_kb/connectors/devto.py",
+      "article_kb/connectors/medium.py",
+      "article_kb/connectors/rss.py",
+      "article_kb/connectors/substack.py",
+      "article_kb/export.py",
+      "article_kb/extractor.py",
+      "article_kb/models.py",
+      "article_kb/pdf_ingest.py",
+      "article_kb/runner.py",
+      "article_kb/storage.py",
+      "article_kb/utils.py",
+      "main.py"
+    ],
+    "file_count": 15,
+    "function_count": 31,
+    "functions": [
+      {
+        "id": "main:main:6",
+        "name": "main",
+        "module": "main",
+        "file": "main.py",
+        "line": 6,
+        "end_line": 52,
+        "loc": 47,
+        "async": false
+      },
+      {
+        "id": "article_kb.runner:setup_logger:12",
+        "name": "setup_logger",
+        "module": "article_kb.runner",
+        "file": "article_kb/runner.py",
+        "line": 12,
+        "end_line": 15,
+        "loc": 4,
+        "async": false
+      },
+      {
+        "id": "article_kb.runner:run:17",
+        "name": "run",
+        "module": "article_kb.runner",
+        "file": "article_kb/runner.py",
+        "line": 17,
+        "end_line": 72,
+        "loc": 56,
+        "async": false
+      },
+      {
+        "id": "article_kb.models:to_dict:24",
+        "name": "to_dict",
+        "module": "article_kb.models",
+        "file": "article_kb/models.py",
+        "line": 24,
+        "end_line": 25,
+        "loc": 2,
+        "async": false
+      },
+      {
+        "id": "article_kb.export:clean_excel_value:19",
+        "name": "clean_excel_value",
+        "module": "article_kb.export",
+        "file": "article_kb/export.py",
+        "line": 19,
+        "end_line": 28,
+        "loc": 10,
+        "async": false
+      },
+      {
+        "id": "article_kb.export:export_articles:30",
+        "name": "export_articles",
+        "module": "article_kb.export",
+        "file": "article_kb/export.py",
+        "line": 30,
+        "end_line": 56,
+        "loc": 27,
+        "async": false
+      },
+      {
+        "id": "article_kb.extractor:extract_article_text:6",
+        "name": "extract_article_text",
+        "module": "article_kb.extractor",
+        "file": "article_kb/extractor.py",
+        "line": 6,
+        "end_line": 35,
+        "loc": 30,
+        "async": false
+      },
+      {
+        "id": "article_kb.pdf_ingest:sha256_file:13",
+        "name": "sha256_file",
+        "module": "article_kb.pdf_ingest",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 13,
+        "end_line": 18,
+        "loc": 6,
+        "async": false
+      },
+      {
+        "id": "article_kb.pdf_ingest:_pdf_date:21",
+        "name": "_pdf_date",
+        "module": "article_kb.pdf_ingest",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 21,
+        "end_line": 31,
+        "loc": 11,
+        "async": false
+      },
+      {
+        "id": "article_kb.pdf_ingest:extract_pdf:34",
+        "name": "extract_pdf",
+        "module": "article_kb.pdf_ingest",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 34,
+        "end_line": 85,
+        "loc": 52,
+        "async": false
+      },
+      {
+        "id": "article_kb.pdf_ingest:discover_pdfs:88",
+        "name": "discover_pdfs",
+        "module": "article_kb.pdf_ingest",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 88,
+        "end_line": 97,
+        "loc": 10,
+        "async": false
+      },
+      {
+        "id": "article_kb.pdf_ingest:import_pdfs:100",
+        "name": "import_pdfs",
+        "module": "article_kb.pdf_ingest",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 100,
+        "end_line": 137,
+        "loc": 38,
+        "async": false
+      },
+      {
+        "id": "article_kb.utils:utc_now:13",
+        "name": "utc_now",
+        "module": "article_kb.utils",
+        "file": "article_kb/utils.py",
+        "line": 13,
+        "end_line": 14,
+        "loc": 2,
+        "async": false
+      },
+      {
+        "id": "article_kb.utils:canonicalize_url:17",
+        "name": "canonicalize_url",
+        "module": "article_kb.utils",
+        "file": "article_kb/utils.py",
+        "line": 17,
+        "end_line": 32,
+        "loc": 16,
+        "async": false
+      },
+      {
+        "id": "article_kb.utils:parse_date:35",
+        "name": "parse_date",
+        "module": "article_kb.utils",
+        "file": "article_kb/utils.py",
+        "line": 35,
+        "end_line": 51,
+        "loc": 17,
+        "async": false
+      },
+      {
+        "id": "article_kb.utils:clean_text:54",
+        "name": "clean_text",
+        "module": "article_kb.utils",
+        "file": "article_kb/utils.py",
+        "line": 54,
+        "end_line": 59,
+        "loc": 6,
+        "async": false
+      },
+      {
+        "id": "article_kb.utils:stable_hash:62",
+        "name": "stable_hash",
+        "module": "article_kb.utils",
+        "file": "article_kb/utils.py",
+        "line": 62,
+        "end_line": 64,
+        "loc": 3,
+        "async": false
+      },
+      {
+        "id": "article_kb.storage:__init__:33",
+        "name": "__init__",
+        "module": "article_kb.storage",
+        "file": "article_kb/storage.py",
+        "line": 33,
+        "end_line": 44,
+        "loc": 12,
+        "async": false
+      },
+      {
+        "id": "article_kb.storage:connect:46",
+        "name": "connect",
+        "module": "article_kb.storage",
+        "file": "article_kb/storage.py",
+        "line": 46,
+        "end_line": 47,
+        "loc": 2,
+        "async": false
+      },
+      {
+        "id": "article_kb.storage:has_content:49",
+        "name": "has_content",
+        "module": "article_kb.storage",
+        "file": "article_kb/storage.py",
+        "line": 49,
+        "end_line": 55,
+        "loc": 7,
+        "async": false
+      },
+      {
+        "id": "article_kb.storage:has_content_hash:57",
+        "name": "has_content_hash",
+        "module": "article_kb.storage",
+        "file": "article_kb/storage.py",
+        "line": 57,
+        "end_line": 63,
+        "loc": 7,
+        "async": false
+      },
+      {
+        "id": "article_kb.storage:save_articles:65",
+        "name": "save_articles",
+        "module": "article_kb.storage",
+        "file": "article_kb/storage.py",
+        "line": 65,
+        "end_line": 92,
+        "loc": 28,
+        "async": false
+      },
+      {
+        "id": "article_kb.storage:fetch_all:94",
+        "name": "fetch_all",
+        "module": "article_kb.storage",
+        "file": "article_kb/storage.py",
+        "line": 94,
+        "end_line": 99,
+        "loc": 6,
+        "async": false
+      },
+      {
+        "id": "article_kb.storage:count:101",
+        "name": "count",
+        "module": "article_kb.storage",
+        "file": "article_kb/storage.py",
+        "line": 101,
+        "end_line": 103,
+        "loc": 3,
+        "async": false
+      },
+      {
+        "id": "article_kb.storage:count_with_content:105",
+        "name": "count_with_content",
+        "module": "article_kb.storage",
+        "file": "article_kb/storage.py",
+        "line": 105,
+        "end_line": 109,
+        "loc": 5,
+        "async": false
+      },
+      {
+        "id": "article_kb.connectors.devto:discover:9",
+        "name": "discover",
+        "module": "article_kb.connectors.devto",
+        "file": "article_kb/connectors/devto.py",
+        "line": 9,
+        "end_line": 40,
+        "loc": 32,
+        "async": false
+      },
+      {
+        "id": "article_kb.connectors.rss:discover:10",
+        "name": "discover",
+        "module": "article_kb.connectors.rss",
+        "file": "article_kb/connectors/rss.py",
+        "line": 10,
+        "end_line": 83,
+        "loc": 74,
+        "async": false
+      },
+      {
+        "id": "article_kb.connectors.substack:discover:10",
+        "name": "discover",
+        "module": "article_kb.connectors.substack",
+        "file": "article_kb/connectors/substack.py",
+        "line": 10,
+        "end_line": 15,
+        "loc": 6,
+        "async": false
+      },
+      {
+        "id": "article_kb.connectors.medium:discover:10",
+        "name": "discover",
+        "module": "article_kb.connectors.medium",
+        "file": "article_kb/connectors/medium.py",
+        "line": 10,
+        "end_line": 38,
+        "loc": 29,
+        "async": false
+      },
+      {
+        "id": "article_kb.connectors.base:__init__:7",
+        "name": "__init__",
+        "module": "article_kb.connectors.base",
+        "file": "article_kb/connectors/base.py",
+        "line": 7,
+        "end_line": 9,
+        "loc": 3,
+        "async": false
+      },
+      {
+        "id": "article_kb.connectors.base:discover:12",
+        "name": "discover",
+        "module": "article_kb.connectors.base",
+        "file": "article_kb/connectors/base.py",
+        "line": 12,
+        "end_line": 14,
+        "loc": 3,
+        "async": false
+      }
+    ],
+    "imports": [
+      {
+        "source": "main",
+        "target": "argparse",
+        "file": "main.py",
+        "kind": "import"
+      },
+      {
+        "source": "main",
+        "target": "json",
+        "file": "main.py",
+        "kind": "import"
+      },
+      {
+        "source": "main",
+        "target": "article_kb.runner",
+        "file": "main.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "main",
+        "target": "logging",
+        "file": "main.py",
+        "kind": "import"
+      },
+      {
+        "source": "main",
+        "target": "article_kb.pdf_ingest",
+        "file": "main.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "logging",
+        "file": "article_kb/runner.py",
+        "kind": "import"
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "time",
+        "file": "article_kb/runner.py",
+        "kind": "import"
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "requests",
+        "file": "article_kb/runner.py",
+        "kind": "import"
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "article_kb.connectors.medium",
+        "file": "article_kb/runner.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "article_kb.connectors.substack",
+        "file": "article_kb/runner.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "article_kb.connectors.devto",
+        "file": "article_kb/runner.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "article_kb.connectors.rss",
+        "file": "article_kb/runner.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "article_kb.extractor",
+        "file": "article_kb/runner.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "article_kb.storage",
+        "file": "article_kb/runner.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "article_kb.export",
+        "file": "article_kb/runner.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.models",
+        "target": "dataclasses",
+        "file": "article_kb/models.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.models",
+        "target": "typing",
+        "file": "article_kb/models.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.export",
+        "target": "pathlib",
+        "file": "article_kb/export.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.export",
+        "target": "pandas",
+        "file": "article_kb/export.py",
+        "kind": "import"
+      },
+      {
+        "source": "article_kb.export",
+        "target": "re",
+        "file": "article_kb/export.py",
+        "kind": "import"
+      },
+      {
+        "source": "article_kb.extractor",
+        "target": "requests",
+        "file": "article_kb/extractor.py",
+        "kind": "import"
+      },
+      {
+        "source": "article_kb.extractor",
+        "target": "trafilatura",
+        "file": "article_kb/extractor.py",
+        "kind": "import"
+      },
+      {
+        "source": "article_kb.extractor",
+        "target": "bs4",
+        "file": "article_kb/extractor.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "pathlib",
+        "file": "article_kb/pdf_ingest.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "hashlib",
+        "file": "article_kb/pdf_ingest.py",
+        "kind": "import"
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "logging",
+        "file": "article_kb/pdf_ingest.py",
+        "kind": "import"
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "pypdf",
+        "file": "article_kb/pdf_ingest.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "article_kb.models",
+        "file": "article_kb/pdf_ingest.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "article_kb.storage",
+        "file": "article_kb/pdf_ingest.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "article_kb.utils",
+        "file": "article_kb/pdf_ingest.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "article_kb.export",
+        "file": "article_kb/pdf_ingest.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "hashlib",
+        "file": "article_kb/utils.py",
+        "kind": "import"
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "re",
+        "file": "article_kb/utils.py",
+        "kind": "import"
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "datetime",
+        "file": "article_kb/utils.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "email.utils",
+        "file": "article_kb/utils.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "urllib.parse",
+        "file": "article_kb/utils.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "sqlite3",
+        "file": "article_kb/storage.py",
+        "kind": "import"
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "pathlib",
+        "file": "article_kb/storage.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "article_kb.utils",
+        "file": "article_kb/storage.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.connectors.devto",
+        "target": "article_kb.connectors.base",
+        "file": "article_kb/connectors/devto.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.connectors.devto",
+        "target": "article_kb.models",
+        "file": "article_kb/connectors/devto.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.connectors.devto",
+        "target": "article_kb.utils",
+        "file": "article_kb/connectors/devto.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "xml.etree.ElementTree",
+        "file": "article_kb/connectors/rss.py",
+        "kind": "import"
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "article_kb.connectors.base",
+        "file": "article_kb/connectors/rss.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "article_kb.models",
+        "file": "article_kb/connectors/rss.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "article_kb.utils",
+        "file": "article_kb/connectors/rss.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.connectors.substack",
+        "target": "xml.etree.ElementTree",
+        "file": "article_kb/connectors/substack.py",
+        "kind": "import"
+      },
+      {
+        "source": "article_kb.connectors.substack",
+        "target": "article_kb.connectors.base",
+        "file": "article_kb/connectors/substack.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.connectors.substack",
+        "target": "article_kb.models",
+        "file": "article_kb/connectors/substack.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.connectors.substack",
+        "target": "article_kb.utils",
+        "file": "article_kb/connectors/substack.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.connectors.medium",
+        "target": "xml.etree.ElementTree",
+        "file": "article_kb/connectors/medium.py",
+        "kind": "import"
+      },
+      {
+        "source": "article_kb.connectors.medium",
+        "target": "article_kb.connectors.base",
+        "file": "article_kb/connectors/medium.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.connectors.medium",
+        "target": "article_kb.models",
+        "file": "article_kb/connectors/medium.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.connectors.medium",
+        "target": "article_kb.utils",
+        "file": "article_kb/connectors/medium.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.connectors",
+        "target": "medium",
+        "file": "article_kb/connectors/__init__.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.connectors",
+        "target": "devto",
+        "file": "article_kb/connectors/__init__.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.connectors",
+        "target": "rss",
+        "file": "article_kb/connectors/__init__.py",
+        "kind": "from_import"
+      },
+      {
+        "source": "article_kb.connectors.base",
+        "target": "abc",
+        "file": "article_kb/connectors/base.py",
+        "kind": "from_import"
+      }
+    ],
+    "calls": [
+      {
+        "source": "main",
+        "target": "ArgumentParser",
+        "file": "main.py",
+        "line": 7
+      },
+      {
+        "source": "main",
+        "target": "add_argument",
+        "file": "main.py",
+        "line": 10
+      },
+      {
+        "source": "main",
+        "target": "add_argument",
+        "file": "main.py",
+        "line": 11
+      },
+      {
+        "source": "main",
+        "target": "add_argument",
+        "file": "main.py",
+        "line": 12
+      },
+      {
+        "source": "main",
+        "target": "add_argument",
+        "file": "main.py",
+        "line": 13
+      },
+      {
+        "source": "main",
+        "target": "add_mutually_exclusive_group",
+        "file": "main.py",
+        "line": 18
+      },
+      {
+        "source": "main",
+        "target": "add_argument",
+        "file": "main.py",
+        "line": 19
+      },
+      {
+        "source": "main",
+        "target": "add_argument",
+        "file": "main.py",
+        "line": 20
+      },
+      {
+        "source": "main",
+        "target": "add_argument",
+        "file": "main.py",
+        "line": 21
+      },
+      {
+        "source": "main",
+        "target": "add_argument",
+        "file": "main.py",
+        "line": 22
+      },
+      {
+        "source": "main",
+        "target": "parse_args",
+        "file": "main.py",
+        "line": 23
+      },
+      {
+        "source": "main",
+        "target": "main",
+        "file": "main.py",
+        "line": 56
+      },
+      {
+        "source": "main",
+        "target": "open",
+        "file": "main.py",
+        "line": 25
+      },
+      {
+        "source": "main",
+        "target": "load",
+        "file": "main.py",
+        "line": 26
+      },
+      {
+        "source": "main",
+        "target": "run",
+        "file": "main.py",
+        "line": 29
+      },
+      {
+        "source": "main",
+        "target": "basicConfig",
+        "file": "main.py",
+        "line": 39
+      },
+      {
+        "source": "main",
+        "target": "import_pdfs",
+        "file": "main.py",
+        "line": 41
+      },
+      {
+        "source": "main",
+        "target": "print",
+        "file": "main.py",
+        "line": 48
+      },
+      {
+        "source": "main",
+        "target": "items",
+        "file": "main.py",
+        "line": 49
+      },
+      {
+        "source": "main",
+        "target": "print",
+        "file": "main.py",
+        "line": 50
+      },
+      {
+        "source": "main",
+        "target": "error",
+        "file": "main.py",
+        "line": 52
+      },
+      {
+        "source": "main",
+        "target": "getLogger",
+        "file": "main.py",
+        "line": 45
+      },
+      {
+        "source": "main",
+        "target": "set",
+        "file": "main.py",
+        "line": 33
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "basicConfig",
+        "file": "article_kb/runner.py",
+        "line": 13
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "getLogger",
+        "file": "article_kb/runner.py",
+        "line": 15
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "setup_logger",
+        "file": "article_kb/runner.py",
+        "line": 18
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "Session",
+        "file": "article_kb/runner.py",
+        "line": 19
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "update",
+        "file": "article_kb/runner.py",
+        "line": 21
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "SQLiteStorage",
+        "file": "article_kb/runner.py",
+        "line": 22
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "items",
+        "file": "article_kb/runner.py",
+        "line": 31
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "fetch_all",
+        "file": "article_kb/runner.py",
+        "line": 64
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "export_articles",
+        "file": "article_kb/runner.py",
+        "line": 65
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "print",
+        "file": "article_kb/runner.py",
+        "line": 66
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "print",
+        "file": "article_kb/runner.py",
+        "line": 69
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "print",
+        "file": "article_kb/runner.py",
+        "line": 70
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "print",
+        "file": "article_kb/runner.py",
+        "line": 71
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "print",
+        "file": "article_kb/runner.py",
+        "line": 72
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "MediumConnector",
+        "file": "article_kb/runner.py",
+        "line": 24
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "DevToConnector",
+        "file": "article_kb/runner.py",
+        "line": 25
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "get",
+        "file": "article_kb/runner.py",
+        "line": 41
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "print",
+        "file": "article_kb/runner.py",
+        "line": 68
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "get",
+        "file": "article_kb/runner.py",
+        "line": 31
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "get",
+        "file": "article_kb/runner.py",
+        "line": 34
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "RSSConnector",
+        "file": "article_kb/runner.py",
+        "line": 36
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "get",
+        "file": "article_kb/runner.py",
+        "line": 36
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "warning",
+        "file": "article_kb/runner.py",
+        "line": 38
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "dict",
+        "file": "article_kb/runner.py",
+        "line": 43
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "discover",
+        "file": "article_kb/runner.py",
+        "line": 45
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "save_articles",
+        "file": "article_kb/runner.py",
+        "line": 57
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "append",
+        "file": "article_kb/runner.py",
+        "line": 58
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "info",
+        "file": "article_kb/runner.py",
+        "line": 59
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "count",
+        "file": "article_kb/runner.py",
+        "line": 69
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "count_with_content",
+        "file": "article_kb/runner.py",
+        "line": 70
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "has_content",
+        "file": "article_kb/runner.py",
+        "line": 48
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "extract_article_text",
+        "file": "article_kb/runner.py",
+        "line": 52
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "int",
+        "file": "article_kb/runner.py",
+        "line": 55
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "sleep",
+        "file": "article_kb/runner.py",
+        "line": 56
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "len",
+        "file": "article_kb/runner.py",
+        "line": 60
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "exception",
+        "file": "article_kb/runner.py",
+        "line": 62
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "bool",
+        "file": "article_kb/runner.py",
+        "line": 55
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "float",
+        "file": "article_kb/runner.py",
+        "line": 56
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "len",
+        "file": "article_kb/runner.py",
+        "line": 58
+      },
+      {
+        "source": "article_kb.runner",
+        "target": "get",
+        "file": "article_kb/runner.py",
+        "line": 56
+      },
+      {
+        "source": "article_kb.models",
+        "target": "asdict",
+        "file": "article_kb/models.py",
+        "line": 25
+      },
+      {
+        "source": "article_kb.export",
+        "target": "compile",
+        "file": "article_kb/export.py",
+        "line": 14
+      },
+      {
+        "source": "article_kb.export",
+        "target": "isinstance",
+        "file": "article_kb/export.py",
+        "line": 22
+      },
+      {
+        "source": "article_kb.export",
+        "target": "mkdir",
+        "file": "article_kb/export.py",
+        "line": 31
+      },
+      {
+        "source": "article_kb.export",
+        "target": "DataFrame",
+        "file": "article_kb/export.py",
+        "line": 32
+      },
+      {
+        "source": "article_kb.export",
+        "target": "to_csv",
+        "file": "article_kb/export.py",
+        "line": 39
+      },
+      {
+        "source": "article_kb.export",
+        "target": "copy",
+        "file": "article_kb/export.py",
+        "line": 41
+      },
+      {
+        "source": "article_kb.export",
+        "target": "apply",
+        "file": "article_kb/export.py",
+        "line": 43
+      },
+      {
+        "source": "article_kb.export",
+        "target": "to_excel",
+        "file": "article_kb/export.py",
+        "line": 47
+      },
+      {
+        "source": "article_kb.export",
+        "target": "print",
+        "file": "article_kb/export.py",
+        "line": 53
+      },
+      {
+        "source": "article_kb.export",
+        "target": "print",
+        "file": "article_kb/export.py",
+        "line": 54
+      },
+      {
+        "source": "article_kb.export",
+        "target": "sub",
+        "file": "article_kb/export.py",
+        "line": 23
+      },
+      {
+        "source": "article_kb.export",
+        "target": "Path",
+        "file": "article_kb/export.py",
+        "line": 37
+      },
+      {
+        "source": "article_kb.export",
+        "target": "Path",
+        "file": "article_kb/export.py",
+        "line": 38
+      },
+      {
+        "source": "article_kb.export",
+        "target": "Path",
+        "file": "article_kb/export.py",
+        "line": 31
+      },
+      {
+        "source": "article_kb.export",
+        "target": "map",
+        "file": "article_kb/export.py",
+        "line": 44
+      },
+      {
+        "source": "article_kb.extractor",
+        "target": "get",
+        "file": "article_kb/extractor.py",
+        "line": 9
+      },
+      {
+        "source": "article_kb.extractor",
+        "target": "raise_for_status",
+        "file": "article_kb/extractor.py",
+        "line": 10
+      },
+      {
+        "source": "article_kb.extractor",
+        "target": "extract",
+        "file": "article_kb/extractor.py",
+        "line": 11
+      },
+      {
+        "source": "article_kb.extractor",
+        "target": "BeautifulSoup",
+        "file": "article_kb/extractor.py",
+        "line": 21
+      },
+      {
+        "source": "article_kb.extractor",
+        "target": "soup",
+        "file": "article_kb/extractor.py",
+        "line": 22
+      },
+      {
+        "source": "article_kb.extractor",
+        "target": "strip",
+        "file": "article_kb/extractor.py",
+        "line": 18
+      },
+      {
+        "source": "article_kb.extractor",
+        "target": "decompose",
+        "file": "article_kb/extractor.py",
+        "line": 23
+      },
+      {
+        "source": "article_kb.extractor",
+        "target": "find",
+        "file": "article_kb/extractor.py",
+        "line": 24
+      },
+      {
+        "source": "article_kb.extractor",
+        "target": "find",
+        "file": "article_kb/extractor.py",
+        "line": 24
+      },
+      {
+        "source": "article_kb.extractor",
+        "target": "get_text",
+        "file": "article_kb/extractor.py",
+        "line": 26
+      },
+      {
+        "source": "article_kb.extractor",
+        "target": "warning",
+        "file": "article_kb/extractor.py",
+        "line": 31
+      },
+      {
+        "source": "article_kb.extractor",
+        "target": "exception",
+        "file": "article_kb/extractor.py",
+        "line": 34
+      },
+      {
+        "source": "article_kb.extractor",
+        "target": "strip",
+        "file": "article_kb/extractor.py",
+        "line": 19
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "sha256",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 14
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "hexdigest",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 18
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "strip",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 25
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "startswith",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 26
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "join",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 28
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "sha256_file",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 36
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "expanduser",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 89
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "is_file",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 92
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "sorted",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 97
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "SQLiteStorage",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 103
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "discover_pdfs",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 104
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "export_articles",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 132
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "open",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 15
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "iter",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 16
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "len",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 29
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "PdfReader",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 38
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "_pdf_date",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 50
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "_pdf_date",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 51
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "enumerate",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 54
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "strip",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 61
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "len",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 62
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "len",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 64
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "Article",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 65
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "exists",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 90
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "FileNotFoundError",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 91
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "rglob",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 96
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "glob",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 96
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "getLogger",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 102
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "fetch_all",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 132
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "len",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 134
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "str",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 136
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "str",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 136
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "update",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 17
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "str",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 25
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "str",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 38
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "split",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 64
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "exception",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 84
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "Path",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 89
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "lower",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 93
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "ValueError",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 94
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "sha256_file",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 109
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "has_content_hash",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 110
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "extract_pdf",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 114
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "save_articles",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 119
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "info",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 124
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "read",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 16
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "isdigit",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 28
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "decrypt",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 41
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "getattr",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 48
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "getattr",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 49
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "getattr",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 50
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "getattr",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 51
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "append",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 56
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "join",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 61
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "strip",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 68
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "strip",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 69
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "str",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 70
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "info",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 112
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "warning",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 117
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "exception",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 128
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "warning",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 58
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "append",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 59
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "resolve",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 70
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "max",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 75
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "is_file",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 97
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "extract_text",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 56
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "strip",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 61
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "str",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 68
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "str",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 69
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "round",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 75
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "lower",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 97
+      },
+      {
+        "source": "article_kb.pdf_ingest",
+        "target": "strip",
+        "file": "article_kb/pdf_ingest.py",
+        "line": 61
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "isoformat",
+        "file": "article_kb/utils.py",
+        "line": 14
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "urlsplit",
+        "file": "article_kb/utils.py",
+        "line": 20
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "urlunsplit",
+        "file": "article_kb/utils.py",
+        "line": 26
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "sub",
+        "file": "article_kb/utils.py",
+        "line": 57
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "sub",
+        "file": "article_kb/utils.py",
+        "line": 58
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "strip",
+        "file": "article_kb/utils.py",
+        "line": 59
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "join",
+        "file": "article_kb/utils.py",
+        "line": 63
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "hexdigest",
+        "file": "article_kb/utils.py",
+        "line": 64
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "strip",
+        "file": "article_kb/utils.py",
+        "line": 20
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "rstrip",
+        "file": "article_kb/utils.py",
+        "line": 25
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "parsedate_to_datetime",
+        "file": "article_kb/utils.py",
+        "line": 39
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "isoformat",
+        "file": "article_kb/utils.py",
+        "line": 42
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "fromisoformat",
+        "file": "article_kb/utils.py",
+        "line": 46
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "isoformat",
+        "file": "article_kb/utils.py",
+        "line": 49
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "now",
+        "file": "article_kb/utils.py",
+        "line": 14
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "parse_qsl",
+        "file": "article_kb/utils.py",
+        "line": 22
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "lower",
+        "file": "article_kb/utils.py",
+        "line": 27
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "lower",
+        "file": "article_kb/utils.py",
+        "line": 28
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "urlencode",
+        "file": "article_kb/utils.py",
+        "line": 30
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "replace",
+        "file": "article_kb/utils.py",
+        "line": 41
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "replace",
+        "file": "article_kb/utils.py",
+        "line": 46
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "replace",
+        "file": "article_kb/utils.py",
+        "line": 48
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "strip",
+        "file": "article_kb/utils.py",
+        "line": 63
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "sha256",
+        "file": "article_kb/utils.py",
+        "line": 64
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "astimezone",
+        "file": "article_kb/utils.py",
+        "line": 42
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "astimezone",
+        "file": "article_kb/utils.py",
+        "line": 49
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "encode",
+        "file": "article_kb/utils.py",
+        "line": 64
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "startswith",
+        "file": "article_kb/utils.py",
+        "line": 23
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "lower",
+        "file": "article_kb/utils.py",
+        "line": 23
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "str",
+        "file": "article_kb/utils.py",
+        "line": 63
+      },
+      {
+        "source": "article_kb.utils",
+        "target": "lower",
+        "file": "article_kb/utils.py",
+        "line": 23
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "mkdir",
+        "file": "article_kb/storage.py",
+        "line": 34
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "connect",
+        "file": "article_kb/storage.py",
+        "line": 47
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "connect",
+        "file": "article_kb/storage.py",
+        "line": 36
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "executescript",
+        "file": "article_kb/storage.py",
+        "line": 37
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "connect",
+        "file": "article_kb/storage.py",
+        "line": 50
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "fetchone",
+        "file": "article_kb/storage.py",
+        "line": 51
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "bool",
+        "file": "article_kb/storage.py",
+        "line": 55
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "connect",
+        "file": "article_kb/storage.py",
+        "line": 58
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "fetchone",
+        "file": "article_kb/storage.py",
+        "line": 59
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "connect",
+        "file": "article_kb/storage.py",
+        "line": 67
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "connect",
+        "file": "article_kb/storage.py",
+        "line": 95
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "connect",
+        "file": "article_kb/storage.py",
+        "line": 102
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "connect",
+        "file": "article_kb/storage.py",
+        "line": 106
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "execute",
+        "file": "article_kb/storage.py",
+        "line": 40
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "execute",
+        "file": "article_kb/storage.py",
+        "line": 42
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "execute",
+        "file": "article_kb/storage.py",
+        "line": 44
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "to_dict",
+        "file": "article_kb/storage.py",
+        "line": 69
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "utc_now",
+        "file": "article_kb/storage.py",
+        "line": 70
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "execute",
+        "file": "article_kb/storage.py",
+        "line": 71
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "max",
+        "file": "article_kb/storage.py",
+        "line": 91
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "dict",
+        "file": "article_kb/storage.py",
+        "line": 97
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "fetchone",
+        "file": "article_kb/storage.py",
+        "line": 103
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "fetchone",
+        "file": "article_kb/storage.py",
+        "line": 107
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "Path",
+        "file": "article_kb/storage.py",
+        "line": 34
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "execute",
+        "file": "article_kb/storage.py",
+        "line": 38
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "execute",
+        "file": "article_kb/storage.py",
+        "line": 51
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "strip",
+        "file": "article_kb/storage.py",
+        "line": 55
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "execute",
+        "file": "article_kb/storage.py",
+        "line": 59
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "fetchall",
+        "file": "article_kb/storage.py",
+        "line": 97
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "execute",
+        "file": "article_kb/storage.py",
+        "line": 103
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "execute",
+        "file": "article_kb/storage.py",
+        "line": 107
+      },
+      {
+        "source": "article_kb.storage",
+        "target": "execute",
+        "file": "article_kb/storage.py",
+        "line": 97
+      },
+      {
+        "source": "article_kb.connectors.devto",
+        "target": "int",
+        "file": "article_kb/connectors/devto.py",
+        "line": 10
+      },
+      {
+        "source": "article_kb.connectors.devto",
+        "target": "get",
+        "file": "article_kb/connectors/devto.py",
+        "line": 12
+      },
+      {
+        "source": "article_kb.connectors.devto",
+        "target": "raise_for_status",
+        "file": "article_kb/connectors/devto.py",
+        "line": 17
+      },
+      {
+        "source": "article_kb.connectors.devto",
+        "target": "json",
+        "file": "article_kb/connectors/devto.py",
+        "line": 20
+      },
+      {
+        "source": "article_kb.connectors.devto",
+        "target": "get",
+        "file": "article_kb/connectors/devto.py",
+        "line": 10
+      },
+      {
+        "source": "article_kb.connectors.devto",
+        "target": "canonicalize_url",
+        "file": "article_kb/connectors/devto.py",
+        "line": 21
+      },
+      {
+        "source": "article_kb.connectors.devto",
+        "target": "append",
+        "file": "article_kb/connectors/devto.py",
+        "line": 25
+      },
+      {
+        "source": "article_kb.connectors.devto",
+        "target": "get",
+        "file": "article_kb/connectors/devto.py",
+        "line": 21
+      },
+      {
+        "source": "article_kb.connectors.devto",
+        "target": "get",
+        "file": "article_kb/connectors/devto.py",
+        "line": 24
+      },
+      {
+        "source": "article_kb.connectors.devto",
+        "target": "Article",
+        "file": "article_kb/connectors/devto.py",
+        "line": 25
+      },
+      {
+        "source": "article_kb.connectors.devto",
+        "target": "min",
+        "file": "article_kb/connectors/devto.py",
+        "line": 14
+      },
+      {
+        "source": "article_kb.connectors.devto",
+        "target": "get",
+        "file": "article_kb/connectors/devto.py",
+        "line": 31
+      },
+      {
+        "source": "article_kb.connectors.devto",
+        "target": "get",
+        "file": "article_kb/connectors/devto.py",
+        "line": 32
+      },
+      {
+        "source": "article_kb.connectors.devto",
+        "target": "get",
+        "file": "article_kb/connectors/devto.py",
+        "line": 34
+      },
+      {
+        "source": "article_kb.connectors.devto",
+        "target": "join",
+        "file": "article_kb/connectors/devto.py",
+        "line": 35
+      },
+      {
+        "source": "article_kb.connectors.devto",
+        "target": "get",
+        "file": "article_kb/connectors/devto.py",
+        "line": 36
+      },
+      {
+        "source": "article_kb.connectors.devto",
+        "target": "stable_hash",
+        "file": "article_kb/connectors/devto.py",
+        "line": 37
+      },
+      {
+        "source": "article_kb.connectors.devto",
+        "target": "get",
+        "file": "article_kb/connectors/devto.py",
+        "line": 28
+      },
+      {
+        "source": "article_kb.connectors.devto",
+        "target": "get",
+        "file": "article_kb/connectors/devto.py",
+        "line": 29
+      },
+      {
+        "source": "article_kb.connectors.devto",
+        "target": "get",
+        "file": "article_kb/connectors/devto.py",
+        "line": 33
+      },
+      {
+        "source": "article_kb.connectors.devto",
+        "target": "get",
+        "file": "article_kb/connectors/devto.py",
+        "line": 37
+      },
+      {
+        "source": "article_kb.connectors.devto",
+        "target": "get",
+        "file": "article_kb/connectors/devto.py",
+        "line": 29
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "get",
+        "file": "article_kb/connectors/rss.py",
+        "line": 11
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "print",
+        "file": "article_kb/connectors/rss.py",
+        "line": 12
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "get",
+        "file": "article_kb/connectors/rss.py",
+        "line": 16
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "raise_for_status",
+        "file": "article_kb/connectors/rss.py",
+        "line": 17
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "print",
+        "file": "article_kb/connectors/rss.py",
+        "line": 18
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "fromstring",
+        "file": "article_kb/connectors/rss.py",
+        "line": 19
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "findall",
+        "file": "article_kb/connectors/rss.py",
+        "line": 20
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "print",
+        "file": "article_kb/connectors/rss.py",
+        "line": 21
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "findall",
+        "file": "article_kb/connectors/rss.py",
+        "line": 25
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "clean_text",
+        "file": "article_kb/connectors/rss.py",
+        "line": 28
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "findtext",
+        "file": "article_kb/connectors/rss.py",
+        "line": 32
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "canonicalize_url",
+        "file": "article_kb/connectors/rss.py",
+        "line": 37
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "lower",
+        "file": "article_kb/connectors/rss.py",
+        "line": 65
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "append",
+        "file": "article_kb/connectors/rss.py",
+        "line": 69
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "exception",
+        "file": "article_kb/connectors/rss.py",
+        "line": 82
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "find",
+        "file": "article_kb/connectors/rss.py",
+        "line": 34
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "findtext",
+        "file": "article_kb/connectors/rss.py",
+        "line": 42
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "findtext",
+        "file": "article_kb/connectors/rss.py",
+        "line": 43
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "findtext",
+        "file": "article_kb/connectors/rss.py",
+        "line": 44
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "findtext",
+        "file": "article_kb/connectors/rss.py",
+        "line": 48
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "findtext",
+        "file": "article_kb/connectors/rss.py",
+        "line": 49
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "findtext",
+        "file": "article_kb/connectors/rss.py",
+        "line": 50
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "findtext",
+        "file": "article_kb/connectors/rss.py",
+        "line": 54
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "findtext",
+        "file": "article_kb/connectors/rss.py",
+        "line": 55
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "findtext",
+        "file": "article_kb/connectors/rss.py",
+        "line": 56
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "clean_text",
+        "file": "article_kb/connectors/rss.py",
+        "line": 59
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "Article",
+        "file": "article_kb/connectors/rss.py",
+        "line": 69
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "get",
+        "file": "article_kb/connectors/rss.py",
+        "line": 18
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "len",
+        "file": "article_kb/connectors/rss.py",
+        "line": 21
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "findtext",
+        "file": "article_kb/connectors/rss.py",
+        "line": 29
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "findtext",
+        "file": "article_kb/connectors/rss.py",
+        "line": 30
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "get",
+        "file": "article_kb/connectors/rss.py",
+        "line": 36
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "findall",
+        "file": "article_kb/connectors/rss.py",
+        "line": 60
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "join",
+        "file": "article_kb/connectors/rss.py",
+        "line": 65
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "lower",
+        "file": "article_kb/connectors/rss.py",
+        "line": 66
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "get",
+        "file": "article_kb/connectors/rss.py",
+        "line": 59
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "get",
+        "file": "article_kb/connectors/rss.py",
+        "line": 70
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "clean_text",
+        "file": "article_kb/connectors/rss.py",
+        "line": 73
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "parse_date",
+        "file": "article_kb/connectors/rss.py",
+        "line": 75
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "clean_text",
+        "file": "article_kb/connectors/rss.py",
+        "line": 76
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "stable_hash",
+        "file": "article_kb/connectors/rss.py",
+        "line": 78
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "clean_text",
+        "file": "article_kb/connectors/rss.py",
+        "line": 65
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "join",
+        "file": "article_kb/connectors/rss.py",
+        "line": 65
+      },
+      {
+        "source": "article_kb.connectors.rss",
+        "target": "join",
+        "file": "article_kb/connectors/rss.py",
+        "line": 77
+      },
+      {
+        "source": "article_kb.connectors.substack",
+        "target": "get",
+        "file": "article_kb/connectors/substack.py",
+        "line": 12
+      },
+      {
+        "source": "article_kb.connectors.substack",
+        "target": "raise_for_status",
+        "file": "article_kb/connectors/substack.py",
+        "line": 13
+      },
+      {
+        "source": "article_kb.connectors.substack",
+        "target": "fromstring",
+        "file": "article_kb/connectors/substack.py",
+        "line": 14
+      },
+      {
+        "source": "article_kb.connectors.substack",
+        "target": "replace",
+        "file": "article_kb/connectors/substack.py",
+        "line": 11
+      },
+      {
+        "source": "article_kb.connectors.medium",
+        "target": "get",
+        "file": "article_kb/connectors/medium.py",
+        "line": 12
+      },
+      {
+        "source": "article_kb.connectors.medium",
+        "target": "raise_for_status",
+        "file": "article_kb/connectors/medium.py",
+        "line": 13
+      },
+      {
+        "source": "article_kb.connectors.medium",
+        "target": "fromstring",
+        "file": "article_kb/connectors/medium.py",
+        "line": 14
+      },
+      {
+        "source": "article_kb.connectors.medium",
+        "target": "findall",
+        "file": "article_kb/connectors/medium.py",
+        "line": 17
+      },
+      {
+        "source": "article_kb.connectors.medium",
+        "target": "canonicalize_url",
+        "file": "article_kb/connectors/medium.py",
+        "line": 18
+      },
+      {
+        "source": "article_kb.connectors.medium",
+        "target": "clean_text",
+        "file": "article_kb/connectors/medium.py",
+        "line": 21
+      },
+      {
+        "source": "article_kb.connectors.medium",
+        "target": "clean_text",
+        "file": "article_kb/connectors/medium.py",
+        "line": 23
+      },
+      {
+        "source": "article_kb.connectors.medium",
+        "target": "parse_date",
+        "file": "article_kb/connectors/medium.py",
+        "line": 24
+      },
+      {
+        "source": "article_kb.connectors.medium",
+        "target": "append",
+        "file": "article_kb/connectors/medium.py",
+        "line": 26
+      },
+      {
+        "source": "article_kb.connectors.medium",
+        "target": "replace",
+        "file": "article_kb/connectors/medium.py",
+        "line": 11
+      },
+      {
+        "source": "article_kb.connectors.medium",
+        "target": "findtext",
+        "file": "article_kb/connectors/medium.py",
+        "line": 18
+      },
+      {
+        "source": "article_kb.connectors.medium",
+        "target": "findtext",
+        "file": "article_kb/connectors/medium.py",
+        "line": 21
+      },
+      {
+        "source": "article_kb.connectors.medium",
+        "target": "findtext",
+        "file": "article_kb/connectors/medium.py",
+        "line": 22
+      },
+      {
+        "source": "article_kb.connectors.medium",
+        "target": "findtext",
+        "file": "article_kb/connectors/medium.py",
+        "line": 23
+      },
+      {
+        "source": "article_kb.connectors.medium",
+        "target": "findtext",
+        "file": "article_kb/connectors/medium.py",
+        "line": 24
+      },
+      {
+        "source": "article_kb.connectors.medium",
+        "target": "clean_text",
+        "file": "article_kb/connectors/medium.py",
+        "line": 25
+      },
+      {
+        "source": "article_kb.connectors.medium",
+        "target": "Article",
+        "file": "article_kb/connectors/medium.py",
+        "line": 26
+      },
+      {
+        "source": "article_kb.connectors.medium",
+        "target": "findall",
+        "file": "article_kb/connectors/medium.py",
+        "line": 25
+      },
+      {
+        "source": "article_kb.connectors.medium",
+        "target": "stable_hash",
+        "file": "article_kb/connectors/medium.py",
+        "line": 35
+      },
+      {
+        "source": "article_kb.connectors.medium",
+        "target": "join",
+        "file": "article_kb/connectors/medium.py",
+        "line": 34
+      }
+    ],
+    "syntax_errors": [],
+    "analysis_limits": [
+      "Static AST analysis cannot fully resolve reflection, dynamic imports, monkey-patching, dependency injection, decorators that replace callables, or runtime plugin dispatch."
+    ],
+    "source_version": "unknown",
+    "version_source": "not_declared",
+    "readme_excerpt": "# Article Knowledge Base\n\nMulti-source article discovery and full-text collection.\n\n## Storage\n- SQLite `data/articles.db`: metadata and full extracted article body in the `content` column.\n- CSV/Excel `exports/articles.csv` and `articles.xlsx`: metadata-only columns, unchanged from the previous export schema.\n- Existing metadata-only databases are automatically migrated by adding the `content` column.\n\n## Sources\nMedium tag RSS and Dev.to tag API connectors are implemented. Substack, FAUN and generic sites use configured RSS/Atom feeds in `config/sources.json`. Medium is enabled by default.\n\n## Install and run\n```bash\npython -m venv .venv\nsource .venv/bin/activate\npip install -r requirements.txt\npython main.py\n```\nRun selected sources:\n```bash\npython main.py --sources medium\npython main.py --sources medium devto\n```\n\n## Extraction\nTrafilatura extracts readable article text, with a limited BeautifulSoup fallback. Pages requiring login, paywall access, CAPTCHA, or JavaScript rendering may not be extractable. The crawler does not bypass access controls. Existing rows without text are backfilled when rediscovered; rows that already have text are skipped.\n\nRespect source terms, robots guidance, copyright restrictions and rate limits. Store/process article text only where you have permission.\n\n\n## Import PDF files\n\nPDFs are stored as records in the same `articles` table (`source='pdf'`). The complete extracted text is saved in `content`. CSV/Excel exports remain metadata-only and keep the same export columns.\n\nImport one file:\n\n```bash\npython main.py --pdf \"/path/to/research-paper.pdf\" --pdf-only\n```\n\nImport every PDF in a folder and all subfolders:\n\n```bash\npython main.py --pdf-dir \"/path/to/pdfs\" --pdf-only\n```\n\nScan only the selected folder (no subfolders):\n\n```bash\npython main.py --pdf-dir \"/path/to/pdfs\" --pdf-only --non-recursive\n```\n\nRun web collection and then import a PDF folder in one run by omitting `--pdf-only`:\n\n```bash\npython main.py --pdf-dir \"/path/to/pdfs\"\n```\n\nThe importer uses SHA-256 to skip the same PDF if it is imported again, even if the file is renamed or moved. It extracts text from text-based PDFs using `pypdf`. Image-only/scanned PDFs are recorded with `scanned_pdf_ocr_required`; OCR is not included yet. Password-protected PDFs that cannot be opened with an empty password are skipped. The importer does not bypass document encryption or access restrictions.\n\nThe database adds `page_count`; this field is intentionally not added to CSV/Excel, so the existing export layout remains unchanged.\n",
+    "detected_frameworks": [],
+    "dependency_manifests": [
+      "requirements.txt"
+    ]
+  },
+  "dependency_graph": {
+    "module_edges": [
+      {
+        "from": "main",
+        "to": "article_kb.runner",
+        "file": "main.py",
+        "kind": "from_import"
+      },
+      {
+        "from": "main",
+        "to": "article_kb.pdf_ingest",
+        "file": "main.py",
+        "kind": "from_import"
+      },
+      {
+        "from": "article_kb.runner",
+        "to": "article_kb.connectors.medium",
+        "file": "article_kb/runner.py",
+        "kind": "from_import"
+      },
+      {
+        "from": "article_kb.runner",
+        "to": "article_kb.connectors.substack",
+        "file": "article_kb/runner.py",
+        "kind": "from_import"
+      },
+      {
+        "from": "article_kb.runner",
+        "to": "article_kb.connectors.devto",
+        "file": "article_kb/runner.py",
+        "kind": "from_import"
+      },
+      {
+        "from": "article_kb.runner",
+        "to": "article_kb.connectors.rss",
+        "file": "article_kb/runner.py",
+        "kind": "from_import"
+      },
+      {
+        "from": "article_kb.runner",
+        "to": "article_kb.extractor",
+        "file": "article_kb/runner.py",
+        "kind": "from_import"
+      },
+      {
+        "from": "article_kb.runner",
+        "to": "article_kb.storage",
+        "file": "article_kb/runner.py",
+        "kind": "from_import"
+      },
+      {
+        "from": "article_kb.runner",
+        "to": "article_kb.export",
+        "file": "article_kb/runner.py",
+        "kind": "from_import"
+      },
+      {
+        "from": "article_kb.pdf_ingest",
+        "to": "article_kb.models",
+        "file": "article_kb/pdf_ingest.py",
+        "kind": "from_import"
+      },
+      {
+        "from": "article_kb.pdf_ingest",
+        "to": "article_kb.storage",
+        "file": "article_kb/pdf_ingest.py",
+        "kind": "from_import"
+      },
+      {
+        "from": "article_kb.pdf_ingest",
+        "to": "article_kb.utils",
+        "file": "article_kb/pdf_ingest.py",
+        "kind": "from_import"
+      },
+      {
+        "from": "article_kb.pdf_ingest",
+        "to": "article_kb.export",
+        "file": "article_kb/pdf_ingest.py",
+        "kind": "from_import"
+      },
+      {
+        "from": "article_kb.storage",
+        "to": "article_kb.utils",
+        "file": "article_kb/storage.py",
+        "kind": "from_import"
+      },
+      {
+        "from": "article_kb.connectors.devto",
+        "to": "article_kb.connectors.base",
+        "file": "article_kb/connectors/devto.py",
+        "kind": "from_import"
+      },
+      {
+        "from": "article_kb.connectors.devto",
+        "to": "article_kb.models",
+        "file": "article_kb/connectors/devto.py",
+        "kind": "from_import"
+      },
+      {
+        "from": "article_kb.connectors.devto",
+        "to": "article_kb.utils",
+        "file": "article_kb/connectors/devto.py",
+        "kind": "from_import"
+      },
+      {
+        "from": "article_kb.connectors.rss",
+        "to": "article_kb.connectors.base",
+        "file": "article_kb/connectors/rss.py",
+        "kind": "from_import"
+      },
+      {
+        "from": "article_kb.connectors.rss",
+        "to": "article_kb.models",
+        "file": "article_kb/connectors/rss.py",
+        "kind": "from_import"
+      },
+      {
+        "from": "article_kb.connectors.rss",
+        "to": "article_kb.utils",
+        "file": "article_kb/connectors/rss.py",
+        "kind": "from_import"
+      },
+      {
+        "from": "article_kb.connectors.substack",
+        "to": "article_kb.connectors.base",
+        "file": "article_kb/connectors/substack.py",
+        "kind": "from_import"
+      },
+      {
+        "from": "article_kb.connectors.substack",
+        "to": "article_kb.models",
+        "file": "article_kb/connectors/substack.py",
+        "kind": "from_import"
+      },
+      {
+        "from": "article_kb.connectors.substack",
+        "to": "article_kb.utils",
+        "file": "article_kb/connectors/substack.py",
+        "kind": "from_import"
+      },
+      {
+        "from": "article_kb.connectors.medium",
+        "to": "article_kb.connectors.base",
+        "file": "article_kb/connectors/medium.py",
+        "kind": "from_import"
+      },
+      {
+        "from": "article_kb.connectors.medium",
+        "to": "article_kb.models",
+        "file": "article_kb/connectors/medium.py",
+        "kind": "from_import"
+      },
+      {
+        "from": "article_kb.connectors.medium",
+        "to": "article_kb.utils",
+        "file": "article_kb/connectors/medium.py",
+        "kind": "from_import"
+      }
+    ],
+    "symbol_references": {
+      "ArgumentParser": [
+        "main.py"
+      ],
+      "add_argument": [
+        "main.py"
+      ],
+      "add_mutually_exclusive_group": [
+        "main.py"
+      ],
+      "parse_args": [
+        "main.py"
+      ],
+      "main": [
+        "main.py"
+      ],
+      "open": [
+        "article_kb/pdf_ingest.py",
+        "main.py"
+      ],
+      "load": [
+        "main.py"
+      ],
+      "run": [
+        "main.py"
+      ],
+      "basicConfig": [
+        "article_kb/runner.py",
+        "main.py"
+      ],
+      "import_pdfs": [
+        "main.py"
+      ],
+      "print": [
+        "article_kb/connectors/rss.py",
+        "article_kb/export.py",
+        "article_kb/runner.py",
+        "main.py"
+      ],
+      "items": [
+        "article_kb/runner.py",
+        "main.py"
+      ],
+      "error": [
+        "main.py"
+      ],
+      "getLogger": [
+        "article_kb/pdf_ingest.py",
+        "article_kb/runner.py",
+        "main.py"
+      ],
+      "set": [
+        "main.py"
+      ],
+      "setup_logger": [
+        "article_kb/runner.py"
+      ],
+      "Session": [
+        "article_kb/runner.py"
+      ],
+      "update": [
+        "article_kb/pdf_ingest.py",
+        "article_kb/runner.py"
+      ],
+      "SQLiteStorage": [
+        "article_kb/pdf_ingest.py",
+        "article_kb/runner.py"
+      ],
+      "fetch_all": [
+        "article_kb/pdf_ingest.py",
+        "article_kb/runner.py"
+      ],
+      "export_articles": [
+        "article_kb/pdf_ingest.py",
+        "article_kb/runner.py"
+      ],
+      "MediumConnector": [
+        "article_kb/runner.py"
+      ],
+      "DevToConnector": [
+        "article_kb/runner.py"
+      ],
+      "get": [
+        "article_kb/connectors/devto.py",
+        "article_kb/connectors/medium.py",
+        "article_kb/connectors/rss.py",
+        "article_kb/connectors/substack.py",
+        "article_kb/extractor.py",
+        "article_kb/runner.py"
+      ],
+      "RSSConnector": [
+        "article_kb/runner.py"
+      ],
+      "warning": [
+        "article_kb/extractor.py",
+        "article_kb/pdf_ingest.py",
+        "article_kb/runner.py"
+      ],
+      "dict": [
+        "article_kb/runner.py",
+        "article_kb/storage.py"
+      ],
+      "discover": [
+        "article_kb/runner.py"
+      ],
+      "save_articles": [
+        "article_kb/pdf_ingest.py",
+        "article_kb/runner.py"
+      ],
+      "append": [
+        "article_kb/connectors/devto.py",
+        "article_kb/connectors/medium.py",
+        "article_kb/connectors/rss.py",
+        "article_kb/pdf_ingest.py",
+        "article_kb/runner.py"
+      ],
+      "info": [
+        "article_kb/pdf_ingest.py",
+        "article_kb/runner.py"
+      ],
+      "count": [
+        "article_kb/runner.py"
+      ],
+      "count_with_content": [
+        "article_kb/runner.py"
+      ],
+      "has_content": [
+        "article_kb/runner.py"
+      ],
+      "extract_article_text": [
+        "article_kb/runner.py"
+      ],
+      "int": [
+        "article_kb/connectors/devto.py",
+        "article_kb/runner.py"
+      ],
+      "sleep": [
+        "article_kb/runner.py"
+      ],
+      "len": [
+        "article_kb/connectors/rss.py",
+        "article_kb/pdf_ingest.py",
+        "article_kb/runner.py"
+      ],
+      "exception": [
+        "article_kb/connectors/rss.py",
+        "article_kb/extractor.py",
+        "article_kb/pdf_ingest.py",
+        "article_kb/runner.py"
+      ],
+      "bool": [
+        "article_kb/runner.py",
+        "article_kb/storage.py"
+      ],
+      "float": [
+        "article_kb/runner.py"
+      ],
+      "asdict": [
+        "article_kb/models.py"
+      ],
+      "compile": [
+        "article_kb/export.py"
+      ],
+      "isinstance": [
+        "article_kb/export.py"
+      ],
+      "mkdir": [
+        "article_kb/export.py",
+        "article_kb/storage.py"
+      ],
+      "DataFrame": [
+        "article_kb/export.py"
+      ],
+      "to_csv": [
+        "article_kb/export.py"
+      ],
+      "copy": [
+        "article_kb/export.py"
+      ],
+      "apply": [
+        "article_kb/export.py"
+      ],
+      "to_excel": [
+        "article_kb/export.py"
+      ],
+      "sub": [
+        "article_kb/export.py",
+        "article_kb/utils.py"
+      ],
+      "Path": [
+        "article_kb/export.py",
+        "article_kb/pdf_ingest.py",
+        "article_kb/storage.py"
+      ],
+      "map": [
+        "article_kb/export.py"
+      ],
+      "raise_for_status": [
+        "article_kb/connectors/devto.py",
+        "article_kb/connectors/medium.py",
+        "article_kb/connectors/rss.py",
+        "article_kb/connectors/substack.py",
+        "article_kb/extractor.py"
+      ],
+      "extract": [
+        "article_kb/extractor.py"
+      ],
+      "BeautifulSoup": [
+        "article_kb/extractor.py"
+      ],
+      "soup": [
+        "article_kb/extractor.py"
+      ],
+      "strip": [
+        "article_kb/extractor.py",
+        "article_kb/pdf_ingest.py",
+        "article_kb/storage.py",
+        "article_kb/utils.py"
+      ],
+      "decompose": [
+        "article_kb/extractor.py"
+      ],
+      "find": [
+        "article_kb/connectors/rss.py",
+        "article_kb/extractor.py"
+      ],
+      "get_text": [
+        "article_kb/extractor.py"
+      ],
+      "sha256": [
+        "article_kb/pdf_ingest.py",
+        "article_kb/utils.py"
+      ],
+      "hexdigest": [
+        "article_kb/pdf_ingest.py",
+        "article_kb/utils.py"
+      ],
+      "startswith": [
+        "article_kb/pdf_ingest.py",
+        "article_kb/utils.py"
+      ],
+      "join": [
+        "article_kb/connectors/devto.py",
+        "article_kb/connectors/medium.py",
+        "article_kb/connectors/rss.py",
+        "article_kb/pdf_ingest.py",
+        "article_kb/utils.py"
+      ],
+      "sha256_file": [
+        "article_kb/pdf_ingest.py"
+      ],
+      "expanduser": [
+        "article_kb/pdf_ingest.py"
+      ],
+      "is_file": [
+        "article_kb/pdf_ingest.py"
+      ],
+      "sorted": [
+        "article_kb/pdf_ingest.py"
+      ],
+      "discover_pdfs": [
+        "article_kb/pdf_ingest.py"
+      ],
+      "iter": [
+        "article_kb/pdf_ingest.py"
+      ],
+      "PdfReader": [
+        "article_kb/pdf_ingest.py"
+      ],
+      "_pdf_date": [
+        "article_kb/pdf_ingest.py"
+      ],
+      "enumerate": [
+        "article_kb/pdf_ingest.py"
+      ],
+      "Article": [
+        "article_kb/connectors/devto.py",
+        "article_kb/connectors/medium.py",
+        "article_kb/connectors/rss.py",
+        "article_kb/pdf_ingest.py"
+      ],
+      "exists": [
+        "article_kb/pdf_ingest.py"
+      ],
+      "FileNotFoundError": [
+        "article_kb/pdf_ingest.py"
+      ],
+      "rglob": [
+        "article_kb/pdf_ingest.py"
+      ],
+      "glob": [
+        "article_kb/pdf_ingest.py"
+      ],
+      "str": [
+        "article_kb/pdf_ingest.py",
+        "article_kb/utils.py"
+      ],
+      "split": [
+        "article_kb/pdf_ingest.py"
+      ],
+      "lower": [
+        "article_kb/connectors/rss.py",
+        "article_kb/pdf_ingest.py",
+        "article_kb/utils.py"
+      ],
+      "ValueError": [
+        "article_kb/pdf_ingest.py"
+      ],
+      "has_content_hash": [
+        "article_kb/pdf_ingest.py"
+      ],
+      "extract_pdf": [
+        "article_kb/pdf_ingest.py"
+      ],
+      "read": [
+        "article_kb/pdf_ingest.py"
+      ],
+      "isdigit": [
+        "article_kb/pdf_ingest.py"
+      ],
+      "decrypt": [
+        "article_kb/pdf_ingest.py"
+      ],
+      "getattr": [
+        "article_kb/pdf_ingest.py"
+      ],
+      "resolve": [
+        "article_kb/pdf_ingest.py"
+      ],
+      "max": [
+        "article_kb/pdf_ingest.py",
+        "article_kb/storage.py"
+      ],
+      "extract_text": [
+        "article_kb/pdf_ingest.py"
+      ],
+      "round": [
+        "article_kb/pdf_ingest.py"
+      ],
+      "isoformat": [
+        "article_kb/utils.py"
+      ],
+      "urlsplit": [
+        "article_kb/utils.py"
+      ],
+      "urlunsplit": [
+        "article_kb/utils.py"
+      ],
+      "rstrip": [
+        "article_kb/utils.py"
+      ],
+      "parsedate_to_datetime": [
+        "article_kb/utils.py"
+      ],
+      "fromisoformat": [
+        "article_kb/utils.py"
+      ],
+      "now": [
+        "article_kb/utils.py"
+      ],
+      "parse_qsl": [
+        "article_kb/utils.py"
+      ],
+      "urlencode": [
+        "article_kb/utils.py"
+      ],
+      "replace": [
+        "article_kb/connectors/medium.py",
+        "article_kb/connectors/substack.py",
+        "article_kb/utils.py"
+      ],
+      "astimezone": [
+        "article_kb/utils.py"
+      ],
+      "encode": [
+        "article_kb/utils.py"
+      ],
+      "connect": [
+        "article_kb/storage.py"
+      ],
+      "executescript": [
+        "article_kb/storage.py"
+      ],
+      "fetchone": [
+        "article_kb/storage.py"
+      ],
+      "execute": [
+        "article_kb/storage.py"
+      ],
+      "to_dict": [
+        "article_kb/storage.py"
+      ],
+      "utc_now": [
+        "article_kb/storage.py"
+      ],
+      "fetchall": [
+        "article_kb/storage.py"
+      ],
+      "json": [
+        "article_kb/connectors/devto.py"
+      ],
+      "canonicalize_url": [
+        "article_kb/connectors/devto.py",
+        "article_kb/connectors/medium.py",
+        "article_kb/connectors/rss.py"
+      ],
+      "min": [
+        "article_kb/connectors/devto.py"
+      ],
+      "stable_hash": [
+        "article_kb/connectors/devto.py",
+        "article_kb/connectors/medium.py",
+        "article_kb/connectors/rss.py"
+      ],
+      "fromstring": [
+        "article_kb/connectors/medium.py",
+        "article_kb/connectors/rss.py",
+        "article_kb/connectors/substack.py"
+      ],
+      "findall": [
+        "article_kb/connectors/medium.py",
+        "article_kb/connectors/rss.py"
+      ],
+      "clean_text": [
+        "article_kb/connectors/medium.py",
+        "article_kb/connectors/rss.py"
+      ],
+      "findtext": [
+        "article_kb/connectors/medium.py",
+        "article_kb/connectors/rss.py"
+      ],
+      "parse_date": [
+        "article_kb/connectors/medium.py",
+        "article_kb/connectors/rss.py"
+      ]
+    },
+    "edge_count": 26,
+    "analysis_mode": "static_ast"
+  },
+  "knowledge_evidence": [
+    {
+      "source": "/Users/diwahar/Desktop/AI engg/code/code-migration-agent/knowledge/corpus/python-migration-notes.md",
+      "title": "python-migration-notes.md",
+      "chunk_id": "/Users/diwahar/Desktop/AI engg/code/code-migration-agent/knowledge/corpus/python-migration-notes.md#chunk-0",
+      "score": 2.0,
+      "ranking_method": "lexical_fallback",
+      "excerpt": "# Python Migration Knowledge Seed\n\nThis file is illustrative local knowledge, not a substitute for official Python release notes.\n\n## Migration workflow\n- Confirm the project's declared minimum and maximum supported Python versions.\n- Read official What's New notes for every version boundary being crossed.\n- Search for removed/deprecated APIs, changed standard-library behavior and dependency support.\n- Add characterization tests before changing behavior-sensitive code.\n- Migrate small dependency-aware units and run targeted tests after each unit.\n- Run the full suite, type checks, linting and packaging checks before completion.\n\n## Compatibility evidence\n- Do not infer compatibility from syntax parsing alone.\n- Check third-party package metadata and supported Python classifiers.\n- Treat dynamic imports, reflection, monkey-patching and plugin discovery as unknowns.\n- Preserve public APIs, serialized formats, CLI contracts, exceptions and side effects.\n- Record exact source URL/version and retrieval timestamp when adding external guidance.\n\n## Safety\n- Work in a dedicated Git worktree.\n- Never edit tests or dependency manifests as a side effect of a code migration.\n- Never run model-"
+    },
+    {
+      "source": "/Users/diwahar/Desktop/AI engg/code/code-migration-agent/knowledge-base-rag/README.md",
+      "title": "README.md",
+      "chunk_id": "/Users/diwahar/Desktop/AI engg/code/code-migration-agent/knowledge-base-rag/README.md#chunk-0",
+      "score": 1.0,
+      "ranking_method": "lexical_fallback",
+      "excerpt": "# Article Knowledge Base\n\nMulti-source article discovery and full-text collection.\n\n## Storage\n- SQLite `data/articles.db`: metadata and full extracted article body in the `content` column.\n- CSV/Excel `exports/articles.csv` and `articles.xlsx`: metadata-only columns, unchanged from the previous export schema.\n- Existing metadata-only databases are automatically migrated by adding the `content` column.\n\n## Sources\nMedium tag RSS and Dev.to tag API connectors are implemented. Substack, FAUN and generic sites use configured RSS/Atom feeds in `config/sources.json`. Medium is enabled by default.\n\n## Install and run\n```bash\npython -m venv .venv\nsource .venv/bin/activate\npip install -r requirements.txt\npython main.py\n```\nRun selected sources:\n```bash\npython main.py --sources medium\npython main.py --sources medium devto\n```\n\n## Extraction\nTrafilatura extracts readable article text, with a limited BeautifulSoup fallback. Pages requiring login, paywall access, CAPTCHA, or JavaScript rendering may not be extractable. The crawler does not bypass access controls. Existing rows without text are backfilled when rediscovered; rows that already have text are skipped.\n\nRespect source terms, robots "
+    },
+    {
+      "source": "/Users/diwahar/Desktop/AI engg/code/code-migration-agent/knowledge-base-rag/README.md",
+      "title": "README.md",
+      "chunk_id": "/Users/diwahar/Desktop/AI engg/code/code-migration-agent/knowledge-base-rag/README.md#chunk-1",
+      "score": 1.0,
+      "ranking_method": "lexical_fallback",
+      "excerpt": " access controls. Existing rows without text are backfilled when rediscovered; rows that already have text are skipped.\n\nRespect source terms, robots guidance, copyright restrictions and rate limits. Store/process article text only where you have permission.\n\n\n## Import PDF files\n\nPDFs are stored as records in the same `articles` table (`source='pdf'`). The complete extracted text is saved in `content`. CSV/Excel exports remain metadata-only and keep the same export columns.\n\nImport one file:\n\n```bash\npython main.py --pdf \"/path/to/research-paper.pdf\" --pdf-only\n```\n\nImport every PDF in a folder and all subfolders:\n\n```bash\npython main.py --pdf-dir \"/path/to/pdfs\" --pdf-only\n```\n\nScan only the selected folder (no subfolders):\n\n```bash\npython main.py --pdf-dir \"/path/to/pdfs\" --pdf-only --non-recursive\n```\n\nRun web collection and then import a PDF folder in one run by omitting `--pdf-only`:\n\n```bash\npython main.py --pdf-dir \"/path/to/pdfs\"\n```\n\nThe importer uses SHA-256 to skip the same PDF if it is imported again, even if the file is renamed or moved. It extracts text from text-based PDFs using `pypdf`. Image-only/scanned PDFs are recorded with `scanned_pdf_ocr_required`; OCR is no"
+    },
+    {
+      "source": "/Users/diwahar/Desktop/AI engg/code/code-migration-agent/knowledge-base-rag/README.md",
+      "title": "README.md",
+      "chunk_id": "/Users/diwahar/Desktop/AI engg/code/code-migration-agent/knowledge-base-rag/README.md#chunk-2",
+      "score": 0.0,
+      "ranking_method": "lexical_fallback",
+      "excerpt": "renamed or moved. It extracts text from text-based PDFs using `pypdf`. Image-only/scanned PDFs are recorded with `scanned_pdf_ocr_required`; OCR is not included yet. Password-protected PDFs that cannot be opened with an empty password are skipped. The importer does not bypass document encryption or access restrictions.\n\nThe database adds `page_count`; this field is intentionally not added to CSV/Excel, so the existing export layout remains unchanged.\n"
+    },
+    {
+      "source": "/Users/diwahar/Desktop/AI engg/code/code-migration-agent/knowledge/corpus/python-migration-notes.md",
+      "title": "python-migration-notes.md",
+      "chunk_id": "/Users/diwahar/Desktop/AI engg/code/code-migration-agent/knowledge/corpus/python-migration-notes.md#chunk-1",
+      "score": 0.0,
+      "ranking_method": "lexical_fallback",
+      "excerpt": "ce.\n\n## Safety\n- Work in a dedicated Git worktree.\n- Never edit tests or dependency manifests as a side effect of a code migration.\n- Never run model-generated shell commands.\n- Require review for public API changes, dependency upgrades, security-sensitive code or low confidence.\n"
+    }
+  ],
+  "migration_plan": {
+    "source_version": "unknown",
+    "target_version": "3.12",
+    "unit_count": 0,
+    "units": [],
+    "execution_policy": "plan_only",
+    "notes": [
+      "No code has been modified by M1/M2.",
+      "Static dependency analysis may miss dynamic dispatch and runtime relationships.",
+      "High-risk units require human review before implementation."
+    ]
+  },
+  "warnings": [
+    "Python version constraint was not detected; planner must not assume a source version."
+  ],
+  "errors": []
+}

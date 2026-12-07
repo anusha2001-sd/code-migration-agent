@@ -1,89 +1,145 @@
-# 🛡️ SIE-Powered Code Migration Agent
-**Track 2: Agentic Engineering**
+# SIE-Powered Code Migration Agent
 
-An autonomous, safety-guarded code migration agent built on **Superlinked Inference Engine (SIE)** that upgrades legacy Python code to modern **Python 3.12+** syntax on a real **65,000+ line** open-source repository (`Textualize/rich`), one verified function at a time.
+A conservative, incremental Python migration agent for the Agentic Engineering track.
+It combines AST-based dependency discovery, SIE-backed retrieval and code generation,
+isolated Git worktrees, targeted tests, rollback, and JSONL audit logging.
 
----
+## What changed in this revision
 
-## 🎯 Problem & Approach
-Migrating a large codebase manually is slow and risky because changing one function can silently break callers across dozens of files. Dumping entire files into an LLM wastes tokens and frequently breaks existing behavior.
+- SIE client initialization is lazy. Analysis and tests can import modules without an API key.
+- Repository paths are explicit (`--repo-dir`); the target repository is not assumed to be bundled.
+- AST-based caller indexing replaces line-substring scanning. Dynamic dispatch remains an explicit limitation.
+- SIE is used for retrieval/ranking and candidate generation. Embedding similarity is not treated as proof of correctness.
+- Each experiment runs in a separate Git worktree. The source checkout is never force-reset.
+- Patches are syntax-checked, path-validated, atomically written and rolled back from a saved file snapshot on test failure.
+- Tests and project configuration are protected. No remote push is implemented.
+- `AGENTS.md` defines behavior-preservation, retrieval, verification and safety rules.
 
-Our agent solves this by pairing **SIE's fast, low-cost retrieval and guardrail models** with **incremental test-driven verification**:
-1. **Map & Sort First (`sie_planner.py`):** Parses the target module using Python's AST, searches the 65,000+ line repository for external callers, uses **SIE (`BAAI/bge-m3` embeddings)** to rank the most relevant caller contexts, and sorts functions from **easiest (leaf)** to **hardest**.
-2. **Migrate & Verify One Function at a Time (`agent.py`):** Upgrades a single function to modern Python 3.12+ syntax (native `list`/`tuple` generics, `X | None` type unions, strict type annotations) via **SIE (`Qwen/Qwen3.5-4B`)**, and immediately runs `pytest`. If tests fail, it automatically reverts and self-heals using the `pytest` error output.
-3. **Never Break Anything (`tools.py`):** Isolates all work on a local feature branch (`agent/with-sie`), enforces path policies and semantic similarity checks via **SIE Guard**, blocks unauthorized edits to test/CI files, logs every step to `audit_log.jsonl`, and requires explicit human `[y/N]` approval before pushing.
+## Requirements
 
----
+- Python 3.10+ for the agent runtime (the target project's supported version still governs generated code).
+- Git installed and available on PATH.
+- A clean Git clone of the target repository.
+- `SIE_API_KEY` for SIE retrieval and code generation.
 
-## 🏗️ Project Structure
+## Setup
 
-```text
-code-migration-agent/
-├── sie_planner.py      # AST parser + SIE (BAAI/bge-m3) caller retrieval & difficulty sorting
-├── tools.py            # Git branch isolation, SIE Guardrails, pytest runner & audit logger
-├── agent.py            # End-to-end migration orchestrator, self-healing loop & benchmark runner
-├── requirements.txt    # Python dependencies (sie_sdk, pytest, numpy, python-dotenv)
-├── audit_log.jsonl     # Auto-generated JSONL trace of every action, test run & blocked edit
-└── target_repo/        # Local clone of Textualize/rich (65,000+ LOC, gitignored)
+```bash
+python -m venv .venv
+# macOS/Linux
+source .venv/bin/activate
+# Windows PowerShell
+# .venv\Scripts\Activate.ps1
+
+python -m pip install -r requirements.txt
 ```
 
----
+Create `.env`:
 
-## 📊 Measured Benchmark: With SIE vs. Without SIE
-Tested end-to-end on **3 real functions** in `rich/filesize.py` (`_to_str`, `pick_unit_and_suffix`, `decimal`) and verified against `tests/test_filesize.py`:
+```dotenv
+SIE_API_KEY=your-key
+SIE_BASE_URL=https://api.superlinked.com
+SIE_EMBEDDING_MODEL=BAAI/bge-m3
+SIE_CODER_MODEL=Qwen/Qwen3.5-4B
+```
 
-| Metric | Without SIE (Blind Migration) | With SIE (`BAAI/bge-m3` + `Qwen3.5-4B`) | Impact |
-| :--- | :--- | :--- | :--- |
-| **Test Pass Rate (`pytest`)** | **0 / 3 (0%)** *(truncated / missing context)* | **3 / 3 (100%)** | **+100% pass rate** |
-| **Total Tokens Used** | Failed / truncated | **1,859 tokens** (`519` + `398` + `942`) | **Low-cost, bounded runs** |
-| **Unsafe Actions Blocked** | N/A | **1 / 1 (100%)** | **Zero policy violations** |
+## Run against Textualize/rich
 
----
+Clone the target separately:
 
-## 🔒 Safety & Guardrails ("Not Break Anything")
-* **Allowed Actions:** Reading repository files, creating isolated feature branches (`agent/*`), modifying target source functions, and running `pytest`.
-* **Blocked Actions (Hard Stop):** Modifying protected paths (`tests/`, `.github/`, `pyproject.toml`, `setup.cfg`, `.git/`), introducing shell/network calls (`os.system`, `subprocess`, `eval`, `exec`), or semantic drift (`cosine similarity < 0.65` via `BAAI/bge-m3`).
-* **Human-in-the-Loop Gate:** Halts before pushing to any shared branch and prompts `Approve pushing branch 'agent/with-sie' to shared remote? [y/N]`.
-* **Full Auditability:** Every branch creation, guard check, function migration, `pytest` run, and human approval decision is appended to `audit_log.jsonl`.
-
----
-
-## 🚀 Quickstart & Reproduction
-
-### 1. Clone & Set Up Environment
 ```bash
-git clone https://github.com
-cd code-migration-agent
+git clone https://github.com/Textualize/rich.git target_repo
+```
 
-python -m venv venv
-# Windows:
-.\venv\Scripts\Activate.ps1
-# Mac/Linux:
-source venv/bin/activate
+Run SIE-enabled migration (defaults to three functions):
 
+```bash
+python agent.py --repo-dir target_repo \
+  --module rich/filesize.py \
+  --test tests/test_filesize.py
+```
+
+Run a control experiment without SIE retrieval context plus the SIE experiment:
+
+```bash
+python agent.py --repo-dir target_repo \
+  --module rich/filesize.py \
+  --test tests/test_filesize.py \
+  --baseline --max-functions 3
+```
+
+Or let the agent clone a repository (destination must not already exist):
+
+```bash
+python agent.py --repo-url https://github.com/Textualize/rich.git \
+  --repo-dir target_repo \
+  --module rich/filesize.py --test tests/test_filesize.py
+```
+
+## Safety model
+
+- The source checkout must be clean before a worktree is created.
+- Each run creates a new local branch/worktree; it does not overwrite the source checkout.
+- Tests, CI, Git metadata and dependency manifests are protected.
+- The model cannot issue arbitrary shell commands.
+- Low-confidence generations are escalated rather than applied.
+- A failed targeted test restores the exact original module content before retry.
+- The agent never pushes or merges. Review the worktree diff and run the full repository suite yourself.
+
+## Important limitations
+
+- Static AST caller discovery does not fully resolve reflection, dynamic imports, monkey-patching,
+  dependency injection or runtime plugin dispatch.
+- Passing one targeted test file is not proof of whole-repository correctness.
+- The current demo is Python-focused. Cross-language migration needs language-specific parsers,
+  build/test adapters and migration policies.
+- The no-SIE control disables SIE caller retrieval/context, but still uses the configured coding
+  model. Treat it as a retrieval-context ablation, not a comparison against a different LLM.
+- Benchmark numbers must be measured from fresh runs; historical values are not hard-coded as claims.
+
+## Audit
+
+`audit_log.jsonl` records worktree creation, planning, policy decisions, patching, rollback,
+pytest outcomes and run completion. Do not commit `.env` or secrets.
+
+
+## Multi-agent architecture: M1 + M2
+
+The project now includes a LangGraph-based analysis and planning workflow.
+
+### Agents delivered
+- Repository Analyst: scans Python files, extracts functions/imports/calls, reads declared Python constraints and dependency manifests.
+- Dependency Agent: builds static module-import edges and symbol-reference maps.
+- Knowledge Agent: chunks local Markdown/text/Python guidance and retrieves evidence. It uses the existing SIE `encode` interface when configured, with an explicitly labeled lexical fallback.
+- Planner Agent: creates dependency-informed migration units, risk labels, priorities and evidence references.
+
+### Orchestrator
+`orchestrator/graph.py` coordinates the four agents through typed shared state:
+Repository Analyst -> Dependency Agent -> Knowledge Agent -> Planner Agent.
+
+M1/M2 are intentionally **plan-only**. They do not patch source files or run generated code. The previous single-agent executor is preserved as `legacy_agent.py`; it is not automatically invoked by this new graph.
+
+### Run
+```bash
 pip install -r requirements.txt
+# Optional: configure SIE_API_KEY in .env. Without it, knowledge retrieval uses lexical ranking.
+python agent.py --repo-dir ./target_repo --target-version 3.12
 ```
 
-### 2. Clone the 65,000+ Line Target Repository
+Optional scope and query:
 ```bash
-git clone --depth 1 https://github.com target_repo
+python agent.py --repo-dir ./target_repo --target-version 3.12 \
+  --scope rich/filesize.py \
+  --knowledge-query "Python 3.8 to 3.12 compatibility changes for pathlib and typing"
 ```
 
-### 3. Add Your SIE API Key
-Create a `.env` file in the root directory:
-```text
-SIE_API_KEY=your-sie-api-key-here
-```
+The workflow writes `migration_plan.json`. It includes repository profile, static dependency graph, retrieved evidence and ordered migration units.
 
-### 4. Run the End-to-End Demo
-```bash
-python -u agent.py
-```
+### SIE integration boundary
+This implementation reuses the uploaded project's `get_sie_client()` and its `client.encode(model, {"text": ...})` interface. It does not invent a SIE reranker API. Current ranking uses cosine similarity over SIE embeddings; lexical fallback is clearly identified in each evidence item. If your SIE account exposes a dedicated reranking capability, add it behind `SIEIntelligence.rank()` after confirming its exact SDK contract.
 
----
-
-## ✅ Hackathon Checklist Verification
-- **Real 50,000+ Line Codebase:** Verified on `Textualize/rich` (~65,000+ lines of Python).
-- **Multi-Capability SIE Usage:** Uses `BAAI/bge-m3` embeddings (caller retrieval + semantic guardrail) and `Qwen/Qwen3.5-4B` (code migration).
-- **Tool Execution & Self-Verification:** Executes real file patches and `pytest` runs after every single function.
-- **Measured Improvement & Safety Proof:** Demonstrates `3/3` verified migrations (`1,859` tokens) vs. `0/3` without SIE context, plus `1/1` unsafe test edit blocked and logged in `audit_log.jsonl`.
+### M1/M2 limitations
+- Static AST analysis is not a complete runtime call graph.
+- The seed knowledge file is illustrative; add versioned official docs and your migration playbooks to `knowledge/corpus/`.
+- The workflow is Python-focused. Other languages need their own parsers and build/test adapters.
+- A migration plan is not proof that a change is correct; implementation and independent verification arrive in later milestones.
